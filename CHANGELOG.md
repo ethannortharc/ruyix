@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.2 — 2026-12-26
+
+A new icon. Upgrade with `ruyix upgrade`.
+
+### Changed
+
+- **A new icon:** an ivory dot set down on an ivory ground line, on vermilion. The page, the browser tab and the
+  installed app use the same flat mark. An app you already installed may keep the old icon until you install it again.
+
 ## 0.4.1 — 2026-11-08
 
 Fixes for the first public release. Upgrade with `ruyix upgrade`.

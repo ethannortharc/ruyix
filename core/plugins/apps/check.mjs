@@ -129,6 +129,8 @@ async function pair(opts = {}) {
   p.send(OP.CONT, Buffer.from('ted'))
   await until(() => p.got.messages.length === 2, 'fragmented message')
   assert.equal(p.got.messages[1].toString(), 'fragmented')
+  // (the pong reaches the client side on a later read than the message reaches the server)
+  await until(() => p.frames.length === 3, 'pong between the parts')
   assert.equal(p.frames[2].opcode, OP.PONG); assert.equal(p.frames[2].payload.toString(), 'mid')
   // the client closes: the close is echoed with its code, the socket ends
   const body = Buffer.alloc(2); body.writeUInt16BE(1000)

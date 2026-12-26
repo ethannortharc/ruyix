@@ -1,4 +1,4 @@
-<p align="center"><img src="core/shell/assets/icon-192.png" width="88" alt="Ruyix icon: two squares set on their corners, overlapping"></p>
+<p align="center"><img src="core/shell/assets/icon-192.png" width="88" alt="Ruyix icon: an ivory dot set down on an ivory ground line, on vermilion"></p>
 
 <h1 align="center">Ruyix</h1>
 

@@ -1,7 +1,4 @@
-// 同心方胜: two squares set on their corners, side by side, overlapping; the small square where they overlap filled in —
-// the traditional 方胜 pattern (two hearts as one: concord, good fortune), in vermilion on a black tile. Plain strokes and
-// one filled shape, clear at 16px (◇◆◇).
-export const MARK_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7.5" fill="#111214"/><g fill="none" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="4"><path d="M13 8.8L20.2 16L13 23.2L5.8 16Z" stroke="#E0452F"/><path d="M19 8.8L26.2 16L19 23.2L11.8 16Z" stroke="#E0452F"/><path d="M16 11.8L20.2 16L16 20.2L11.8 16Z" fill="#E0452F" stroke="none"/></g></svg>'
-// the installed app's icon: the same mark with a little light (a soft fall on the tile, a hairline rim); the PNGs in
-// assets/ are drawn from it. Small sizes in the page use the flat MARK_SVG.
-export const MARK_ICON_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="ruyix-bg" x1="0" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#26282C"/><stop offset="1" stop-color="#0B0C0E"/></linearGradient></defs><rect width="32" height="32" rx="7.5" fill="url(#ruyix-bg)"/><g fill="none" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="4"><path d="M13 8.8L20.2 16L13 23.2L5.8 16Z" stroke="#E0452F"/><path d="M19 8.8L26.2 16L19 23.2L11.8 16Z" stroke="#E0452F"/><path d="M16 11.8L20.2 16L16 20.2L11.8 16Z" fill="#E0452F" stroke="none"/></g><rect x=".35" y=".35" width="31.3" height="31.3" rx="7.15" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width=".7"/></svg>'
+// 落子: a ground line and a dot set down on it — the way is laid, the last piece is placed by a person. Ivory on vermilion,
+// flat: no gradient, outline or shadow, clear at 16px. The same mark at every size, in the page and as the installed app
+// (the PNGs in assets/ are drawn from it). The red runs a little under the ivory, so no gap shows between them.
+export const MARK_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M0 21V7.4A7.4 7.4 0 0 1 7.4 0H24.6A7.4 7.4 0 0 1 32 7.4V21Z" fill="#c8321f"/><path d="M0 20H32V24.6A7.4 7.4 0 0 1 24.6 32H7.4A7.4 7.4 0 0 1 0 24.6Z" fill="#e8d9b8"/><circle cx="20" cy="14.8" r="5.2" fill="#e8d9b8"/></svg>'

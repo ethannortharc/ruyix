@@ -119,10 +119,9 @@ The shell of **Ruyix** over dsh's web client: it gives dsh and the plugins one i
   shrinks. `mode: classic` (or `?ruyix-safe=1`) is the plain sidebar below, with the conversation behind a round
   button. Drawn into the page's body from dsh's overlay layer; dsh's frame is moved and sized by `html[data-ruyix-desk]`
   rules, its grid without the sidebar (`--ruyix-cols`).
-- **Brand**: the mark (同心方胜: two squares on their corners overlapping, the overlap filled — the traditional 方胜 pattern, in
-  vermilion on black; `mark.js`:
-  `MARK_SVG` flat for the page, `MARK_ICON_SVG` with a little light for the installed app, drawn to the PNGs in `assets/`) and the name in the sidebar (replacing dsh's: `cordis.patch.yml` disables
-  `ui-brand-official`), on the conversation's start page, the browser title and icon.
+- **Brand**: the mark (落子: a dot set down on a ground line, ivory on vermilion; `mark.js`: `MARK_SVG`, flat, the same in
+  the page and for the installed app, drawn to the PNGs in `assets/`) and the name in the sidebar (replacing dsh's:
+  `cordis.patch.yml` disables `ui-brand-official`), on the conversation's start page, the browser title and icon.
 - **Sidebar**: the plugins' entries grouped as Workbench · Apps · Agents · System · Sandbox (below); who this Ruyix is
   and its version (and the box's) at the foot. A page a plugin folds into another (`window.__ruyixNav[id] = { into,
   land? }`: the runs and the records into 「任务」) leaves the list, the dock and the pages an agent opens; opened or

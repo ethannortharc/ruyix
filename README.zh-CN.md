@@ -1,4 +1,4 @@
-<p align="center"><img src="core/shell/assets/icon-192.png" width="88" alt="Ruyix 图标：两个方框斜放相叠"></p>
+<p align="center"><img src="core/shell/assets/icon-192.png" width="88" alt="Ruyix 图标：朱红底上，一个象牙色圆点落在象牙色的地平线上"></p>
 
 <h1 align="center">Ruyix</h1>
 
@@ -14,7 +14,7 @@ Ruyix 是给智能体用的桌面。它们在看得见、改得了的工作流�
 它是一组 [DSH](https://www.npmjs.com/package/@deepseek-ai/dsh)（DeepSeek Harness）插件，macOS 和 Linux 上能跑（Windows 暂时不行）；
 也可以整个放进一台 microVM，智能体在里面想改什么都行，碰不到你的电脑。
 
-名字取自「如意」：照你的意思来。图标是方胜纹：两个方框斜放相叠，寓意同心、吉祥。
+名字取自「如意」：照你的意思来。图标是「落子」：一个圆点落在地平线上。路铺好了，最后一子由你来落。
 
 ## 目录
 

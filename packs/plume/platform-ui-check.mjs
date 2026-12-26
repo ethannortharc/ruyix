@@ -57,8 +57,9 @@ else {
   page.setDefaultTimeout(10000)
   page.on('pageerror', e => errors.push(e.message))
   await page.route('http://ruyix.test/**', route => route.fulfill({ contentType: 'text/html', body: '<div id="root"></div>' }))
+  const FRESH = new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10) // not due yet, whatever day this runs
   const profile = (platform = 'x', revision = 1) => ({
-    platform, revision, digest: `${platform}-${revision}`, source: 'reviewed', auditContract: 2, researchedAt: '2026-10-22', expiresAt: '2026-11-22', stale: false,
+    platform, revision, digest: `${platform}-${revision}`, source: 'reviewed', auditContract: 2, researchedAt: '2026-10-22', expiresAt: FRESH, stale: false,
     summary: 'Lead with a useful, standalone point.',
     observations: [{ id: 'opening', dimension: 'opening', statement: 'A reader should understand the first post on its own.', authority: 'editorial', sourceIds: ['s1'], limitations: 'A writing choice, not a ranking guarantee.' }],
     sources: [{ id: 's1', title: 'Official posting guidance', url: 'https://help.x.com/en/using-x/types-of-posts', authority: 'official', publisher: 'X', availability: 'read', accessedAt: '2026-10-22' }], conflicts: [], unknowns: ['No verified reach guarantee.'],
